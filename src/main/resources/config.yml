@@ -1,0 +1,48 @@
+messages:
+  not-in-staff-mode: "STAFF_ Must be in staff mode"
+  entered: "Staff mode ON. Use /staff again to go back to where you were."
+  left: "Staff mode OFF. You were returned to where you entered."
+  no-permission: "You don't have permission to use staff mode."
+
+# Commands that can ONLY be used while in staff mode.
+# Plain names match the command and all its arguments (e.g. "gamemode").
+# Two words match a subcommand only (e.g. "giveaway admin").
+# Aliases are handled automatically (gm -> gamemode).
+restricted-commands:
+  - gamemode
+  - gm
+  - tp
+  - teleport
+  - tphere
+  - tppos
+  - ban
+  - ban-ip
+  - banip
+  - unban
+  - pardon
+  - pardon-ip
+  - tempban
+  - kick
+  - mute
+  - unmute
+  - tempmute
+  - warn
+  - give
+  - clear
+  - effect
+  - enchant
+  - xp
+  - experience
+  - op
+  - deop
+  - whitelist
+  - invsee
+  - enderchest
+  - ec
+  - vanish
+  - fly
+  - restore
+  - buypass
+  - giveaway admin
+  - giveaway adminkeyadd
+  - giveaway.adminkeyadd

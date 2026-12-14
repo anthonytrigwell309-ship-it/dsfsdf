@@ -1,0 +1,17 @@
+name: StaffMode
+version: 1.0.0
+main: com.vexom.staffmode.StaffModePlugin
+api-version: '26.3'
+description: Staff mode (spectator) with return-to-origin and staff-only commands
+commands:
+  staff:
+    description: Toggle staff mode
+    usage: /staff
+    aliases: [staffmode, sm]
+permissions:
+  staffmode.use:
+    description: Can use /staff and is subject to the staff-mode command rule
+    default: op
+  staffmode.bypass:
+    description: Can use restricted staff commands without being in staff mode
+    default: false
